@@ -24,4 +24,4 @@ Quản lý yêu cầu cho dự án Hệ thống Quản Lý Đào tọa (TMS) - I
 - Mỗi UC issue chứa task list liên kết đến FEAT và NEED tương ứng.- Mỗi PR (Pull Request) phải mention ít nhất 1 issue.
 ### Liên kết nhanh
 - [Kanban Board](https://github.com/.../projects/1)
-- - [Issue Templates](https://github.com/.../issues/new/choose)
+- [Issue Templates](https://github.com/.../issues/new/choose)
